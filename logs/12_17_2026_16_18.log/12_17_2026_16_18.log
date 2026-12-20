@@ -1,0 +1,12 @@
+[2026-12-17 16:46:23,049] 24 root-INFO - enter the data ingestion method
+[2026-12-17 16:46:23,054] 27 root-INFO - read the dataset as dataframe
+[2026-12-17 16:46:23,068] 32 root-INFO - train test split initiated
+[2026-12-17 16:46:23,110] 37 root-INFO - ingestion of data is completed
+[2026-12-17 16:46:23,116] 80 root-INFO - Reading train and test completed
+[2026-12-17 16:46:23,116] 82 root-INFO - Obtaining preprocessing object
+[2026-12-17 16:46:23,116] 58 root-INFO - Numerical columns standardized
+[2026-12-17 16:46:23,116] 59 root-INFO - Categorical columns encoding completed
+[2026-12-17 16:46:23,119] 100 root-INFO - Applying preprocessing object on train and test
+[2026-12-17 16:46:23,198] 120 root-INFO - Saving preprocessing object
+[2026-12-17 16:46:23,204] 34 root-INFO - splitting train and test input data
+[2026-12-17 16:46:26,593] 65 root-INFO - best found model on both training and testing

@@ -1,0 +1,7 @@
+[2026-12-20 14:35:48,629] 97 werkzeug-INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5002
+[2026-12-20 14:35:48,629] 97 werkzeug-INFO - [33mPress CTRL+C to quit[0m
+[2026-12-20 14:35:48,632] 97 werkzeug-INFO -  * Restarting with stat
+[2026-12-20 14:46:48,558] 97 werkzeug-WARNING -  * Debugger is active!
+[2026-12-20 14:46:48,565] 97 werkzeug-INFO -  * Debugger PIN: 115-167-558
+[2026-12-20 14:47:16,034] 97 werkzeug-INFO -  * Detected change in 'C:\\Users\\mustafa\\Desktop\\ML project\\app.py', reloading

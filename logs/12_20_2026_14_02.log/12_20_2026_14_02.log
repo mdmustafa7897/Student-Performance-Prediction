@@ -1,0 +1,3 @@
+[2026-12-20 14:58:02,633] 97 werkzeug-WARNING -  * Debugger is active!
+[2026-12-20 14:58:02,641] 97 werkzeug-INFO -  * Debugger PIN: 115-167-558
+[2026-12-20 15:02:34,520] 97 werkzeug-INFO -  * Detected change in 'C:\\Users\\mustafa\\Desktop\\ML project\\src\\pipeline\\predict_pipeline.py', reloading

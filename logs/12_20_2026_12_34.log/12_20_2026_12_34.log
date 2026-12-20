@@ -1,0 +1,4 @@
+[2026-12-20 12:49:34,224] 97 werkzeug-WARNING -  * Debugger is active!
+[2026-12-20 12:49:34,230] 97 werkzeug-INFO -  * Debugger PIN: 115-167-558
+[2026-12-20 12:49:42,343] 97 werkzeug-INFO - 127.0.0.1 - - [20/Dec/2026 12:49:42] "GET / HTTP/1.1" 200 -
+[2026-12-20 12:49:42,541] 97 werkzeug-INFO - 127.0.0.1 - - [20/Dec/2026 12:49:42] "GET / HTTP/1.1" 200 -
